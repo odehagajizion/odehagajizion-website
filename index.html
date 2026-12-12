@@ -139,6 +139,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit}
 
   <style>
   .vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+  .vids .vid:first-child:nth-last-child(odd){grid-column:span 2;aspect-ratio:21/9}
   .shorts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
   .vid{position:relative;display:block;border-radius:6px;overflow:hidden;text-decoration:none;color:#fff;background:radial-gradient(120% 90% at 30% 20%,#3a2f22,#151515 70%);aspect-ratio:16/9;isolation:isolate}
   .shorts .vid{aspect-ratio:9/12}
@@ -157,7 +158,7 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit}
   .vid::after{content:"";position:absolute;inset:0;background:linear-gradient(#0008,transparent 30%,transparent 55%,#000d);z-index:1;pointer-events:none}
   .vid .pl,.vid .lb2{z-index:2}
   .vid.playing .pl{opacity:0;transform:scale(.8)}.vid .pl{transition:transform .3s,opacity .3s}
-  @media(max-width:700px){.vids{grid-template-columns:1fr}.shorts{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.shorts .vid .pl{width:48px;height:48px;margin:-24px 0 0 -24px}.shorts .lb2{font-size:12px}.shorts .lb2 small{display:none}}
+  @media(max-width:700px){.vids{grid-template-columns:1fr}.vids .vid:first-child:nth-last-child(odd){grid-column:auto;aspect-ratio:16/9}.shorts{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.shorts .vid .pl{width:48px;height:48px;margin:-24px 0 0 -24px}.shorts .lb2{font-size:12px}.shorts .lb2 small{display:none}}
   </style>
   <div class="band dark"><div class="wrap">
     <div class="between"><div><span class="kick">Films & behind the scenes</span><h2>Watch the work.</h2></div><a class="btn" href="https://www.youtube.com/@odehagajizion">More on YouTube</a></div>
@@ -569,7 +570,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}footer a{text-decoration:none}fo
 
   const tr=[["Green Leaf Stories with StoryMi Academy and the Institut Français du Nigeria","Workshops and portfolio reviews with Adeokun Adesegun, Sophie Bouillon, Taiwo Aina and Dawali David"],["Rhythms of Resilience, 8th Abuja International Photo Festival","With Osaze Efe, Colins Delfosse, Kelechi Amadi, Onye Ubanatu and Bayo Omoboriowo"],["Lens and Lines Podcast","With Oriye and Ed Kashi"],["Introduction to Drone Journalism","Code for Africa's Drone Journalism Program"]];
   $("tr").innerHTML=tr.map(t=>`<li><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join("");
-  $("logos").innerHTML=["Getty Images","Bill & Melinda Gates Foundation","USAID","UNICEF","UN-WIPO","ECOWAS","ROGEAP","GAIN","CARE Nigeria","Resolve to Save Lives","AIDS Healthcare Foundation","Medicaid Cancer Foundation","GOPA Worldwide Consultants","Beast Philanthropy","Ciclicas","Miva University"].map((c,i)=>i===0?`<li class="lead">${esc(c)} <small>Commissioned contributor</small></li>`:`<li>${esc(c)}</li>`).join("");
+  $("logos").innerHTML=["Getty Images","European Investment Bank","Bill & Melinda Gates Foundation","USAID","UNICEF","UN-WIPO","ECOWAS","ROGEAP","GAIN","CARE Nigeria","Resolve to Save Lives","AIDS Healthcare Foundation","Medicaid Cancer Foundation","GOPA Worldwide Consultants","Beast Philanthropy","Ciclicas","Miva University"].map((c,i)=>i===0?`<li class="lead">${esc(c)} <small>Commissioned contributor</small></li>`:`<li>${esc(c)}</li>`).join("");
   const svcs=[
     {t:"Communications & Strategic Storytelling",g:"Make your work visible. Communicate your value. Build meaningful connections.",d:"I help organisations and businesses develop communication strategies and compelling narratives that strengthen their visibility, communicate their impact and connect with their target audiences.",h:"Services include",l:["Strategic communications and planning","Brand messaging and positioning","Corporate and organisational storytelling","Digital communications and content strategy","Campaign development and execution","Public relations and stakeholder engagement","Social-impact and advocacy communications"],i:"Businesses, NGOs, development organisations, institutions and growing brands."},
     {t:"Documentary Filmmaking & Video Production",g:"Real stories. Thoughtful production. Meaningful perspectives.",d:"I work on documentary and video productions that capture authentic experiences, communicate important issues and preserve stories through film.",h:"Services include",l:["Documentary research and development","Story development and scripting","Documentary filming and production","Interviews and field documentation","Visual storytelling","Corporate and institutional video production","Social-impact films and campaign videos"],i:"NGOs, development organisations, media houses, institutions, production teams and businesses."},
@@ -630,9 +631,9 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}footer a{text-decoration:none}fo
   const slPlay=()=>{clearInterval(st);if(!matchMedia("(prefers-reduced-motion:reduce)").matches)st=setInterval(()=>slGo(si+1),6000)};
   $("sldots").addEventListener("click",e=>{const b=e.target.closest("button");if(b){slGo([...slDots].indexOf(b));slPlay()}});slPlay();
   $("hlw").innerHTML=hl.map((x,i)=>`<button type="button" class="${x[2]}" data-set="hl" data-i="${i}" aria-label="View: ${esc(x[1])}"><img src="img/${x[0]}${x[2]==="big"?"":"-t"}.jpg" alt="${esc(x[1])}" loading="lazy"><span>${esc(x[1])}</span></button>`).join("");
-  const films=[["5C-PXtmkhRY","How to Craft Stories That Move People to Action"],["Dyaoynih2Xg","#SecureApaAgatu"]];
+  const films=[["NJFPhsBc9cc","EIB EU–Nigeria Business Forum"],["__jxCpZ50Eo","ROGEAP ECOWAS CFI Story"],["5LoO9l9kwK8","Working relentlessly to improve the livelihood of internally displaced persons in Benue"],["5C-PXtmkhRY","How to Craft Stories That Move People to Action"],["Dyaoynih2Xg","#SecureApaAgatu"]];
   const bts=[["mpkFOOJalKg","To Be a Woman Means"],["QqUlEJp0rHg","Documentary photography and portfolio review with Green Leaf Stories"],["lMB7YtOzpac","Behind the scenes: ECOWAS documentary series"]];
-  $("vids").innerHTML=films.map(f=>`<a class="vid" data-yt="${f[0]}" href="https://youtu.be/${f[0]}" target="_blank" rel="noopener" aria-label="Play ${esc(f[1])} on YouTube"><img class="th" src="https://i.ytimg.com/vi/${f[0]}/hqdefault.jpg" alt="" loading="lazy"><span class="tag2">FILM</span><span class="pl"></span><span class="lb2">${esc(f[1])}<small>Watch on YouTube ↗</small></span></a>`).join("");
+  $("vids").innerHTML=films.map((f,i)=>`<a class="vid" data-yt="${f[0]}" href="https://youtu.be/${f[0]}" target="_blank" rel="noopener" aria-label="Play ${esc(f[1])} on YouTube"><img class="th" src="https://i.ytimg.com/vi/${f[0]}/${i?"hqdefault":"maxresdefault"}.jpg" alt="" loading="lazy"${i?"":` onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${f[0]}/hqdefault.jpg'"`}><span class="tag2">FILM</span><span class="pl"></span><span class="lb2">${esc(f[1])}<small>Watch on YouTube ↗</small></span></a>`).join("");
   $("shorts").innerHTML=bts.map(f=>`<a class="vid" data-yt="${f[0]}" href="https://youtube.com/shorts/${f[0]}" target="_blank" rel="noopener" aria-label="Play ${esc(f[1])} on YouTube"><img class="th" src="https://i.ytimg.com/vi/${f[0]}/hqdefault.jpg" alt="" loading="lazy"><span class="tag2">BTS</span><span class="pl"></span><span class="lb2">${esc(f[1])}<small>Shorts ↗</small></span></a>`).join("");
 
   // Hover preview: on devices with a mouse, play the video muted inside its card. Click still opens YouTube.
@@ -668,7 +669,7 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}footer a{text-decoration:none}fo
   $("pj").innerHTML=pj.map((p,i)=>`<article data-th="${esc(p.th)}"><div class="pm"><span class="num">${String(i+1).padStart(2,"0")}</span><b>${esc(p.by)}</b><span>${esc(p.where)}</span><span>${esc(p.th)}</span></div><div><h3>${esc(p.t)}</h3>${gal(p.set)}<p>${esc(p.p[0])}</p>${p.p.length>1?`<details><summary>Read the full story</summary>${p.p.slice(1).map(x=>`<p>${esc(x)}</p>`).join("")}</details>`:""}</div></article>`).join("");
   const thArr=themes.slice(1).map(t=>{const ps=pj.filter(p=>p.th===t);return{t,n:ps.length,img:(sets[ps[0].set]||[["hl-11"]])[0][0]}}).sort((a,b)=>b.n-a.n);
   const smalls=thArr.length-1,fillD=(smalls-4)%4===3,fillM=smalls%2===1;
-  $("themes").innerHTML=thArr.map((x,i)=>`<button type="button" data-th="${esc(x.t)}" class="${i===thArr.length-1?(fillD?"fd ":"")+(fillM?"fm":""):""}"><img src="img/${x.img}${i?"-t":""}.jpg" alt="" ${i?'loading="lazy"':''}><b>${esc(x.t)}<small>${x.n} ${x.n>1?"stories":"story"}</small></b></button>`).join("");
+  $("themes").innerHTML=thArr.map((x,i)=>`<button type="button" data-th="${esc(x.t)}" class="${i===thArr.length-1?(fillD?"fd ":"")+(fillM?"fm":""):""}"><img src="img/${x.img}${i?"-t":""}.jpg" alt="" ${i?'loading="lazy"':''}><b>${esc(x.t)}</b></button>`).join("");
   $("themes").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
     const c=[...$("chips").querySelectorAll("button")].find(x=>x.textContent===b.dataset.th);if(c)c.click();
     $("pj").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
