@@ -88,8 +88,12 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit}
   <style>
   .phero{position:relative;min-height:calc(100svh - 64px);display:flex;align-items:flex-end;color:#fff;background:#0d0d0d;overflow:hidden;isolation:isolate}
   .phero .sl{position:absolute;inset:0;z-index:-2;margin:0}
-  .phero .sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.6s ease;transform:scale(1.06)}
-  .phero .sl img.on{opacity:1;animation:kb 9s ease-out forwards}
+  .phero .sl .s{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
+  .phero .sl .s.on{opacity:1}
+  .phero .sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06)}
+  .phero .sl .s.on img{animation:kb 9s ease-out forwards}
+  .phero .sl .pt img.bg{filter:blur(28px) brightness(.55);transform:scale(1.2)!important;animation:none!important}
+  @media(min-width:701px){.phero .sl .pt img:not(.bg){object-fit:contain;object-position:80% 50%!important}}
   @keyframes kb{to{transform:scale(1)}}
   .phero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0006 0,transparent 28%,transparent 45%,#000c 100%)}
   .phero .wrap{width:100%;padding:0 max(5vw,16px) clamp(32px,6vh,64px)}
@@ -617,8 +621,8 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}footer a{text-decoration:none}fo
   const sia=[["sia-01","OAZI IMAGERY SIA on desktop, tablet and mobile (sample data)"],["sia-02","SIA client pipeline, client space and crew and kit schedule (sample data)"],["sia-03","SIA on mobile: one system, four roles (sample data)"],["web-01","The OAZI IMAGERY website on desktop, tablet and mobile"],["web-02","The OAZI IMAGERY website on mobile"]];
   const ceem=[["ceem2-01","Ceempod landing page concept on desktop, tablet and mobile, using the live site wording"],["ceem2-02","Ceempod Pod workspace concept on desktop and mobile"],["ceem2-03","Ceempod mobile concept: start, discover, your Pod, peer review and grow"]];
   const hl=[["hl-11","Women farmers at work beyond dry, tilled soil · CASCADE, Jigawa State","big"],["hl-14","Hands holding freshly harvested red chillies · CASCADE",""],["hl-06","Portrait of a billionaire CEO in silhouette at a high-rise window, Abuja","tall"],["hl-01","An elderly man during a blood-pressure check · Apa-Agatu medical outreach",""],["hl-32","A boy raises his fist against the blue sky · Kano","wide"],["hl-09","A mother and her baby at a consultation · Mission ONE, Niger Republic",""],["school-02","A schoolgirl drinking from a new water tap · Government Girls Secondary School, Bauchi State",""],["hl-23","Schoolgirls cheering · Keep the Girls in School, Aveco Secondary School, Makurdi, Benue State","wide"],["hl-15","The team, arms folded · Enbago Youth & Sports Foundation",""],["hl-29","Dancers in motion · Otukpo Got Talent Season 10",""],["hl-17","Tari FC number 4 with ball and trophy · Miva University student games",""],["hl-30","Campaigners laughing in red · Lead Poisoning Prevention Week 2025, Abuja","wide"],["lagos-02","Portrait outside the World Trade Center, Abuja","tall"],["hl-04","Leaders walking down a stairway, seen from above","wide"],["hl-10","OAZI IMAGERY SIA: one system, four roles · software design (sample data)","wide"],["hl-07","The Vice-Chancellor addressing the Miva Open University 2026 Matriculation Ceremony","wide"],["hl-38","Three girls sharing a book · Ichwa IDP camp, Makurdi, Benue State",""]];
-  const slides=[["hl-11","CASCADE, Jigawa State"],["mtn-14","The Mountain Experience, Abuja"],["hl-32","Learning on the Hillside, Kano"],["hl-29","Otukpo Got Talent Season 10"],["mm-02","Miva Open University Matriculation, Abuja"]];
-  $("slides").innerHTML=slides.map((x,i)=>`<img src="img/${x[0]}.jpg" alt="${esc(x[1])}" ${i?'loading="lazy"':'fetchpriority="high" class="on"'}>`).join("");
+  const slides=[["cascade-hero","CASCADE, Jigawa State","50% 45%"],["niger-01","Mission ONE Medical Outreach, Niger Republic"],["hl-38","Childhood in Displacement, Ichwa IDP camp"],["enbago-15","Enbago Youth & Sports Foundation, Apa-Agatu"],["careers-11","Career Day, Divine Glory Metropolitan School","50% 28%",1],["mm-02","Miva Open University Matriculation, Abuja"],["hl-29","Otukpo Got Talent Season 10"]];
+  $("slides").innerHTML=slides.map((x,i)=>`<div class="s${i?"":" on"}${x[3]?" pt":""}">${x[3]?`<img class="bg" src="img/${x[0]}-t.jpg" alt="" loading="lazy">`:""}<img src="img/${x[0]}.jpg" alt="${esc(x[1])}"${x[2]?` style="object-position:${x[2]}"`:""} ${i?'loading="lazy"':'fetchpriority="high"'}></div>`).join("");
   $("sldots").innerHTML=slides.map((x,i)=>`<button type="button" aria-label="Photo ${i+1}: ${esc(x[1])}"${i?"":" aria-current=\"true\""}></button>`).join("");
   let si=0,st=null;const slImgs=$("slides").children,slDots=$("sldots").children;
   const slGo=i=>{slImgs[si].classList.remove("on");slDots[si].removeAttribute("aria-current");si=(i+slides.length)%slides.length;slImgs[si].classList.add("on");slDots[si].setAttribute("aria-current","true");$("slcap").textContent=slides[si][1]};
