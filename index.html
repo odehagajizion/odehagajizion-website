@@ -124,7 +124,15 @@ p{margin:0 0 1em;max-width:66ch}a{color:inherit}
   .vid:hover .pl,.vid:focus-visible .pl{transform:scale(1.1)}
   .vid .lb2{position:absolute;left:14px;bottom:12px;right:14px;display:flex;justify-content:space-between;align-items:end;gap:8px;font:600 15px Inter,sans-serif}
   .vid .lb2 small{font:500 12px Inter,sans-serif;color:#c9c6bf;white-space:nowrap}
-  .vid .tag2{position:absolute;left:14px;top:12px;font:700 11px Inter,sans-serif;letter-spacing:.12em;color:var(--gold)}
+  .vid .tag2{position:absolute;left:14px;top:12px;font:700 11px Inter,sans-serif;letter-spacing:.12em;color:var(--gold);z-index:3;text-shadow:0 1px 6px #000}
+  .vid .th,.vid .pv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;z-index:-1}
+  .vid .th{transition:transform .5s,opacity .4s}
+  .vid .pv{pointer-events:none;opacity:0;transition:opacity .5s;transform:scale(1.02)}
+  .shorts .vid .pv{height:133.4%;top:-16.7%;bottom:auto}
+  .vid .pv.on{opacity:1}.vid:hover .th{transform:scale(1.04)}
+  .vid::after{content:"";position:absolute;inset:0;background:linear-gradient(#0008,transparent 30%,transparent 55%,#000d);z-index:1;pointer-events:none}
+  .vid .pl,.vid .lb2{z-index:2}
+  .vid.playing .pl{opacity:0;transform:scale(.8)}.vid .pl{transition:transform .3s,opacity .3s}
   @media(max-width:700px){.vids{grid-template-columns:1fr}.shorts{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.shorts .vid .pl{width:48px;height:48px;margin:-24px 0 0 -24px}.shorts .lb2{font-size:12px}.shorts .lb2 small{display:none}}
   </style>
   <div class="band dark"><div class="wrap">
@@ -568,10 +576,28 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}footer a{text-decoration:none}fo
   const ceem=[["ceem2-01","Ceempod landing page concept on desktop, tablet and mobile, using the live site wording"],["ceem2-02","Ceempod Pod workspace concept on desktop and mobile"],["ceem2-03","Ceempod mobile concept: start, discover, your Pod, peer review and grow"]];
   const hl=[["hl-11","Women farmers at work beyond dry, tilled soil · CASCADE, Jigawa State","big"],["hl-14","Hands holding freshly harvested red chillies · CASCADE",""],["hl-06","Portrait of a billionaire CEO in silhouette at a high-rise window, Abuja","tall"],["hl-01","An elderly man during a blood-pressure check · Apa-Agatu medical outreach",""],["hl-32","A boy raises his fist against the blue sky · Kano","wide"],["hl-09","A mother and her baby at a consultation · Mission ONE, Niger Republic",""],["school-02","A schoolgirl drinking from a new water tap · Government Girls Secondary School, Bauchi State",""],["hl-23","Schoolgirls cheering · Keep the Girls in School, Aveco Secondary School, Makurdi, Benue State","wide"],["hl-15","The team, arms folded · Enbago Youth & Sports Foundation",""],["hl-29","Dancers in motion · Otukpo Got Talent Season 10",""],["hl-17","Tari FC number 4 with ball and trophy · Miva University student games",""],["hl-30","Campaigners laughing in red · Lead Poisoning Prevention Week 2025, Abuja","wide"],["lagos-02","Portrait outside the World Trade Center, Abuja","tall"],["hl-04","Leaders walking down a stairway, seen from above","wide"],["hl-10","OAZI IMAGERY SIA: one system, four roles · software design (sample data)","wide"],["hl-07","The Vice-Chancellor addressing the Miva Open University 2026 Matriculation Ceremony","wide"],["hl-38","Three girls sharing a book · Ichwa IDP camp, Makurdi, Benue State",""]];
   $("hlw").innerHTML=hl.map((x,i)=>`<button type="button" class="${x[2]}" data-set="hl" data-i="${i}" aria-label="View: ${esc(x[1])}"><img src="img/${x[0]}${x[2]==="big"?"":"-t"}.jpg" alt="${esc(x[1])}" loading="lazy"><span>${esc(x[1])}</span></button>`).join("");
-  const films=[["5C-PXtmkhRY","Film 01"],["Dyaoynih2Xg","Film 02"]];
-  const bts=[["mpkFOOJalKg","Behind the scenes 01"],["QqUlEJp0rHg","Behind the scenes 02"],["lMB7YtOzpac","Behind the scenes 03"]];
-  $("vids").innerHTML=films.map(f=>`<a class="vid" href="https://youtu.be/${f[0]}" target="_blank" rel="noopener" aria-label="Play ${esc(f[1])} on YouTube"><span class="tag2">FILM</span><span class="pl"></span><span class="lb2">${esc(f[1])}<small>Watch on YouTube ↗</small></span></a>`).join("");
-  $("shorts").innerHTML=bts.map(f=>`<a class="vid" href="https://youtube.com/shorts/${f[0]}" target="_blank" rel="noopener" aria-label="Play ${esc(f[1])} on YouTube"><span class="tag2">BTS</span><span class="pl"></span><span class="lb2">${esc(f[1])}<small>Shorts ↗</small></span></a>`).join("");
+  const films=[["5C-PXtmkhRY","How to Craft Stories That Move People to Action"],["Dyaoynih2Xg","#SecureApaAgatu"]];
+  const bts=[["mpkFOOJalKg","To Be a Woman Means"],["QqUlEJp0rHg","Documentary photography and portfolio review with Green Leaf Stories"],["lMB7YtOzpac","Behind the scenes: ECOWAS documentary series"]];
+  $("vids").innerHTML=films.map(f=>`<a class="vid" data-yt="${f[0]}" href="https://youtu.be/${f[0]}" target="_blank" rel="noopener" aria-label="Play ${esc(f[1])} on YouTube"><img class="th" src="https://i.ytimg.com/vi/${f[0]}/hqdefault.jpg" alt="" loading="lazy"><span class="tag2">FILM</span><span class="pl"></span><span class="lb2">${esc(f[1])}<small>Watch on YouTube ↗</small></span></a>`).join("");
+  $("shorts").innerHTML=bts.map(f=>`<a class="vid" data-yt="${f[0]}" href="https://youtube.com/shorts/${f[0]}" target="_blank" rel="noopener" aria-label="Play ${esc(f[1])} on YouTube"><img class="th" src="https://i.ytimg.com/vi/${f[0]}/hqdefault.jpg" alt="" loading="lazy"><span class="tag2">BTS</span><span class="pl"></span><span class="lb2">${esc(f[1])}<small>Shorts ↗</small></span></a>`).join("");
+
+  // Hover preview: on devices with a mouse, play the video muted inside its card. Click still opens YouTube.
+  if(matchMedia("(hover:hover) and (pointer:fine)").matches&&!matchMedia("(prefers-reduced-motion:reduce)").matches){
+    document.querySelectorAll(".vid[data-yt]").forEach(card=>{
+      let t=null;
+      const stop=()=>{clearTimeout(t);card.classList.remove("playing");card.querySelector(".pv")?.remove()};
+      card.addEventListener("mouseenter",()=>{
+        t=setTimeout(()=>{
+          const id=card.dataset.yt,fr=document.createElement("iframe");
+          fr.className="pv";fr.tabIndex=-1;fr.setAttribute("aria-hidden","true");fr.allow="autoplay; encrypted-media";
+          fr.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&controls=0&loop=1&playlist=${id}&playsinline=1&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1`;
+          fr.addEventListener("load",()=>setTimeout(()=>{if(fr.isConnected){fr.classList.add("on");card.classList.add("playing")}},600));
+          card.prepend(fr);
+        },250);
+      });
+      card.addEventListener("mouseleave",stop);
+    });
+  }
   const mivax=[["mx-01","A student tries a VR headset as classmates gather round"],["mx-02","A student controls a robotic arm with a gamepad in the robotics lab"],["mx-03","Students watch a robotics demonstration with an instructor"],["mx-04","Students exploring robots with the robotics lab team"],["mx-05","Students lean in as an instructor demonstrates a robotic arm"],["mx-06","A student watches a collaborative robot arm at work"],["mx-07","A student in a VR headset holds a controller"],["mx-08","Students laughing as a classmate tries virtual reality"],["mx-09","Students crowd around an e-library computer with a guide"],["mx-10","Students browsing the e-library, seen from behind"],["mx-11","Students facing the e-library shelves and screen"],["mx-12","A visitor reflected beside the library shelves"],["mx-13","A student meets the student success advisory team"]];
   const sets={mivax,hl,ceem,sia,niger,school,cascade,medical,apochi,enbago,me,miva,shewings,otukpo,rogeap,ilpw,eat};
   $("megal").innerHTML=me.map((x,i)=>`<button type="button" data-set="me" data-i="${i}" aria-label="View: ${esc(x[1])}"><img src="img/${x[0]}-t.jpg" alt="${esc(x[1])}" loading="lazy"></button>`).join("");
