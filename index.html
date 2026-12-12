@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zion Odeh Agaji · Communications, Film, Photography & Technology</title>
+<meta name="claude:search" content="Personal portfolio website for Zion Odeh Agaji, a communications professional, documentary filmmaker, photographer and technology specialist. Visitors browse services, selected work, technology projects and send an enquiry. Editorial layout in deep charcoal, warm ivory and muted gold with large headlines and photo frames, like a photographer's or consultant's portfolio site.">
+<meta name="description" content="Zion Odeh Agaji: communications professional, documentary filmmaker, photographer and technology specialist based in Nigeria. Creative Director of OAZI IMAGERY.">
+<link rel="canonical" href="https://odehagajizion.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#151515">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zion Odeh Agaji">
+<meta property="og:title" content="Zion Odeh Agaji: Communications, Documentary, Photography & Technology">
+<meta property="og:description" content="Ethical storytelling, documentary film, photography and digital platforms for organisations, brands and communities.">
+<meta property="og:url" content="https://odehagajizion.com/">
+<meta property="og:image" content="https://odehagajizion.com/img/me-01.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@odehagajizion">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: editorial meets technology; calm, assured, professional.
+   IDEA: a photographer's contact sheet: frames waiting for real work.
+   PICTURE: a charcoal contact sheet of numbered frames, gold crop marks, one frame selected.
+   COLOUR and TYPE: charcoal #151515, ivory #F3F0E9, muted gold #B58A54, slate #68727D; Plus Jakarta Sans + Inter.
+   LAYOUT: sticky nav; hash-routed pages; full-bleed charcoal and ivory bands; generous spacing. */
+:root{color-scheme:light dark;--bg:light-dark(#F3F0E9,#151515);--bg2:light-dark(#EAE5DA,#1d1d1c);--ink:light-dark(#151515,#F3F0E9);--soft:light-dark(#68727D,#a5adb5);--rule:light-dark(#d9d2c4,#2e2e2c);--gold:#B58A54;--char:#151515;--ivory:#F3F0E9}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:800;line-height:1.08;text-wrap:balance;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4.2vw,50px)}h3{font-size:22px;font-weight:700;letter-spacing:-.01em}
+p{margin:0 0 1em;max-width:66ch}a{color:inherit}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.kick{color:var(--gold);font-weight:600;font-size:15px;margin-bottom:14px;display:block}
+.lede{font-size:clamp(17px,1.6vw,19px);color:var(--soft)}
+.dark{background:var(--char);color:var(--ivory)}.dark .lede,.dark p{color:#c9c6bf}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;font-size:15.5px;cursor:pointer;background:none;color:inherit;font-family:inherit}
+.btn.g{background:var(--gold);border-color:var(--gold);color:#151515}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:80px}
+.view{display:none}.view.on{display:block;animation:fade .5s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--char) 94%,transparent);backdrop-filter:blur(8px);color:var(--ivory)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);max-width:calc(1240px + 10vw)}
+.logo{font:800 19px "Plus Jakarta Sans",sans-serif;text-decoration:none;white-space:nowrap;display:flex;gap:8px;align-items:baseline}
+.logo span{color:var(--gold)}
+.logo{align-items:center;gap:10px}.mk{width:30px;height:30px;flex:none}
+.menu{display:flex;gap:2px}
+.menu a{text-decoration:none;padding:10px 13px;border-radius:8px;font-size:15px;font-weight:500;min-height:44px;display:flex;align-items:center;color:#c9c6bf}
+.menu a:hover{color:var(--ivory)}.menu a[aria-current]{color:var(--ivory);box-shadow:inset 0 -2px var(--gold)}
+@media(max-width:900px){.nav .wrap{flex-wrap:wrap;padding-bottom:4px}.menu{width:100%}}
+</style>
+<header class="nav"><div class="wrap">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mk" viewBox="300 300 460 460"><g fill="none" stroke="#fff"><path d="M570.4 708.3A184 184 0 1 1 705.9 579.7" stroke-width="62" stroke-linecap="round"/><path d="M453 614 529 455 604 614" stroke-width="50"/></g><circle cx="663" cy="667" r="38" fill="#fff"/></symbol></svg>
+  <a class="logo" href="#home" aria-label="Zion Odeh Agaji, home"><svg class="mk" aria-hidden="true"><use href="#mk"/></svg>Zion Odeh <span>Agaji</span></a>
+  <nav class="menu scroll" aria-label="Main" id="menu">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#technology">Technology</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main>
+<!-- HOME -->
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr);max-width:980px;gap:clamp(28px,5vw,72px);align-items:center;padding-top:clamp(40px,6vw,88px)}
+.hero h1{font-size:clamp(44px,6.4vw,84px);line-height:1.02}
+.roles{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 26px;color:var(--gold);font-weight:600;font-size:15px}
+.roles span+span::before{content:"·";margin-right:18px;color:#68727D}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.sheet{background:#0d0d0d;border-radius:6px;padding:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;box-shadow:0 40px 70px -40px #000}
+.sheet{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fr{aspect-ratio:3/2;border-radius:2px;position:relative;overflow:hidden;border:0;padding:0;background:#222;cursor:zoom-in}
+.fr img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.fr:hover img{transform:scale(1.04)}
+.fr b{position:absolute;left:6px;bottom:4px;font:600 11px Inter,sans-serif;color:#fff;text-shadow:0 1px 3px #000}
+.fr.sel{outline:2px solid var(--gold);outline-offset:3px}
+.sheetcap{margin-top:12px;font-size:13px;color:#8d939a}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-home">
+  <div class="band dark"><div class="wrap hero">
+    <div>
+      <h1>Stories worth telling. Images worth remembering. Technology that works.</h1>
+      <div class="roles"><span>Communications Professional</span><span>Documentary Filmmaker</span><span>Professional Photographer</span><span>Technology Specialist</span></div>
+      <p class="lede">I help organisations, businesses and individuals communicate their value, tell compelling stories, create powerful visual experiences and build technology-driven solutions.</p>
+      <p>Through strategic communications, documentary filmmaking, professional photography, DevOps and AI engineering, I bring ideas to life with creativity, technical expertise and purposeful execution.</p>
+      <div class="cta"><a class="btn g" href="#work">Explore my work</a><a class="btn" href="#contact">Work with me</a></div>
+    </div>
+  </div></div>
+
+  <style>
+  .hlw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(150px,15vw,230px);grid-auto-flow:dense;gap:8px;margin-top:32px}
+  .hlw button{border:0;padding:0;background:#222;border-radius:3px;overflow:hidden;cursor:zoom-in;position:relative}
+  .hlw button.big{grid-column:span 2;grid-row:span 2}
+  .hlw button.tall{grid-row:span 2}
+  .hlw button.wide{grid-column:span 2}
+  .hlw img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+  .hlw button:hover img{transform:scale(1.04)}
+  .hlw span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;background:linear-gradient(transparent,#000c);color:#fff;font:500 13px Inter,sans-serif;text-align:left;opacity:0;transition:opacity .3s}
+  .hlw button:hover span,.hlw button:focus-visible span{opacity:1}
+  @media(max-width:760px){.hlw{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.hlw button.wide{grid-column:span 2}}
+  @media(hover:none){.hlw span{opacity:1}}
+  </style>
+  <div class="band" style="background:var(--bg)"><div class="wrap">
+    <div class="between"><div><span class="kick">Highlights</span><h2>Real people. Real places. True stories.</h2></div><a class="btn" href="#work">See all work</a></div>
+    <div class="hlw" id="hlw"></div>
+  </div></div>
+
+  <style>
+  .vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+  .shorts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+  .vid{position:relative;display:block;border-radius:6px;overflow:hidden;text-decoration:none;color:#fff;background:radial-gradient(120% 90% at 30% 20%,#3a2f22,#151515 70%);aspect-ratio:16/9;isolation:isolate}
+  .shorts .vid{aspect-ratio:9/12}
+  .vid::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 22px,#ffffff06 22px 23px);z-index:-1}
+  .vid .pl{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:var(--gold);display:grid;place-items:center;transition:transform .3s;box-shadow:0 10px 30px -8px #000}
+  .vid .pl::after{content:"";border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #151515;margin-left:5px}
+  .vid:hover .pl,.vid:focus-visible .pl{transform:scale(1.1)}
+  .vid .lb2{position:absolute;left:14px;bottom:12px;right:14px;display:flex;justify-content:space-between;align-items:end;gap:8px;font:600 15px Inter,sans-serif}
+  .vid .lb2 small{font:500 12px Inter,sans-serif;color:#c9c6bf;white-space:nowrap}
+  .vid .tag2{position:absolute;left:14px;top:12px;font:700 11px Inter,sans-serif;letter-spacing:.12em;color:var(--gold)}
+  @media(max-width:700px){.vids{grid-template-columns:1fr}.shorts{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.shorts .vid .pl{width:48px;height:48px;margin:-24px 0 0 -24px}.shorts .lb2{font-size:12px}.shorts .lb2 small{display:none}}
+  </style>
+  <div class="band dark"><div class="wrap">
+    <div class="between"><div><span class="kick">Films & behind the scenes</span><h2>Watch the work.</h2></div><a class="btn" href="https://www.youtube.com/@odehagajizion">More on YouTube</a></div>
+    <div class="vids" id="vids"></div>
+    <div class="shorts" id="shorts"></div>
+    <p style="font-size:13px;color:#8d939a;margin-top:14px">Videos open on YouTube.</p>
+  </div></div>
+
+
+  <style>
+  .disc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid var(--rule)}
+  .disc article{padding:28px 24px 8px 0;border-right:1px solid var(--rule);margin-right:24px}
+  .disc article:last-child{border:0;margin:0}
+  .num{font:800 15px "Plus Jakarta Sans",sans-serif;color:var(--gold);display:block;margin-bottom:12px}
+  .disc p{color:var(--soft);font-size:15.5px}
+  .between{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+  @media(max-width:960px){.disc{grid-template-columns:repeat(2,minmax(0,1fr))}.disc article:nth-child(2){border:0;margin-right:0}}
+  @media(max-width:560px){.disc{grid-template-columns:1fr}.disc article{border:0;border-bottom:1px solid var(--rule);margin:0;padding-right:0}}
+  </style>
+  <div class="band"><div class="wrap">
+    <div class="between"><div><span class="kick">What I do</span><h2>Turning ideas into meaningful work.</h2></div><a class="btn" href="#services">Discover my services</a></div>
+    <p class="lede" style="margin-top:18px">I work across four professional disciplines, helping clients communicate effectively, create compelling visual content and leverage technology to achieve their objectives.</p>
+    <div class="disc" id="disc"></div>
+  </div></div>
+
+  <style>
+  .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+  .tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
+  .tile{aspect-ratio:4/5;border-radius:4px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px;color:#fff;text-decoration:none}
+  .tile span{position:relative;font:700 19px "Plus Jakarta Sans",sans-serif}
+  .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,#000a)}
+  .tile span{z-index:1}
+  @media(max-width:760px){.split{grid-template-columns:1fr}.tri{grid-template-columns:1fr}.tile{aspect-ratio:16/9}}
+  </style>
+
+  <div class="band"><div class="wrap split">
+    <div><span class="kick">My approach</span><h2>Good work begins with understanding what needs to be achieved.</h2></div>
+    <div>
+      <p>Every project has a purpose. My approach begins with understanding the people, objectives and challenges behind the assignment.</p>
+      <p>I combine strategic thinking, creativity and technical execution to deliver work that is relevant, purposeful and built around the intended outcome.</p>
+      <p>Whether I am documenting a story, developing a communication strategy, producing visual content or building a digital platform, I am committed to delivering work that creates value.</p>
+    </div>
+  </div></div>
+
+  <div class="band dark"><div class="wrap split">
+    <div><span class="kick">Let's work together</span><h2>Have a story to tell, a project to produce or a solution to build?</h2></div>
+    <div>
+      <p>I collaborate with organisations, businesses, creative teams and individuals seeking professional expertise in communications, filmmaking, photography and technology.</p>
+      <p>Let's discuss your next project and explore how we can bring your ideas to life.</p>
+      <a class="btn g" href="#contact">Start a conversation</a>
+    </div>
+  </div></div>
+</section>
+
+<!-- ABOUT -->
+<style>
+.portrait{aspect-ratio:4/5;width:100%;max-width:460px;justify-self:end;border-radius:4px;object-fit:cover;object-position:center 20%;display:block;box-shadow:0 40px 70px -40px #000}
+.megal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(140px,16vw,220px);gap:8px;margin-top:28px}
+.megal button{border:0;padding:0;background:#222;border-radius:3px;overflow:hidden;cursor:zoom-in}
+.megal button:nth-child(1){grid-column:span 2;grid-row:span 2}
+.megal button:nth-child(4){grid-column:span 2}
+.megal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.megal button:hover img{transform:scale(1.04)}
+.techshot{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:4px;display:block}
+@media(max-width:760px){.portrait{justify-self:stretch;max-width:none}.megal{grid-template-columns:1fr 1fr}.megal button:nth-child(1),.megal button:nth-child(4){grid-column:span 2;grid-row:auto}}
+.vals{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.vals li{padding:20px;border:1px solid var(--rule);border-radius:6px;background:var(--bg)}
+.vals b{display:block;font:700 18px "Plus Jakarta Sans",sans-serif;margin-bottom:4px}
+.vals span{color:var(--soft);font-size:15px}
+@media(max-width:560px){.vals{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-about">
+  <div class="band dark"><div class="wrap split" style="align-items:center">
+    <div>
+      <span class="kick">About Zion</span>
+      <h1 style="font-size:clamp(38px,5.2vw,66px)">Creativity, communication and technology in purposeful practice.</h1>
+      <p class="lede" style="margin-top:22px">I am Zion Odeh Agaji, a communications professional, documentary filmmaker, professional photographer and technology specialist.</p>
+    </div>
+    <img class="portrait" src="img/me-01.jpg" alt="Portrait of Zion Odeh Agaji in a blue denim jacket and black glasses">
+  </div></div>
+  <div class="band"><div class="wrap split">
+    <div>
+      <p>My work focuses on people, culture, power and social change across Africa. It sits where development communication, visual journalism and ethical storytelling meet, with a strong emphasis on displacement, governance, education and community resilience. I am a commissioned contributor to Getty Images.</p>
+      <p>Today I serve as <b>Creative Director of OAZI IMAGERY</b>, a strategic information and communications technology organisation within OAZI GROUP. We help nonprofits, governments, agencies and businesses tell true stories of their work and impact, from strategy and documentary production to photography, campaigns and the in-house technology that runs it all.</p>
+      <p>I have worked across education, healthcare, agriculture, technology, climate and skills-development programmes, producing visual and strategic communication for government institutions, international organisations, nonprofits, the private sector and public leaders.</p>
+      <p class="muted" style="font-size:15px">Earlier in my career, I grew from volunteer to Assistant Communications Officer and then Communications Manager at the Samuel Ioron Foundation, documenting stories of displacement in Benue State.</p>
+      <p style="font-weight:600">OAZI IMAGERY · Your story. Our strategy. Shared impact.</p>
+      <a class="btn g" href="https://oaziimagery.org">Visit oaziimagery.org</a>
+    </div>
+    <div>
+      <h3>Beyond the titles</h3><br>
+      <p>I am interested in how stories shape perspectives, how effective communication builds relationships and how technology can make organisations more efficient and create new possibilities.</p>
+      <p>My work has taken me across different projects, communities and professional environments, giving me opportunities to contribute to communications initiatives, social-impact projects, visual productions and digital product development.</p>
+      <p>I am also involved in building and developing digital products and systems, including Ceempod and OAZI's Service Intelligence Architecture.</p>
+    </div>
+  </div></div>
+  <div class="band dark"><div class="wrap">
+    <span class="kick">Behind the lens</span><h2>On assignment, on set and at the desk.</h2>
+    <div class="megal" id="megal"></div>
+  </div></div>
+  <div class="band" style="background:var(--bg2)"><div class="wrap">
+    <span class="kick">What drives my work</span><h2>Four principles behind every project.</h2>
+    <ul class="vals" id="vals"></ul>
+    <p style="margin-top:32px">I enjoy working with people who are building meaningful things, telling important stories and creating solutions that make a difference.</p>
+    <a class="btn g" href="#contact">Interested in working together? Let's talk</a>
+  </div></div>
+  <style>
+  .tr{list-style:none;padding:0;margin:0}
+  .tr li{padding:16px 0;border-top:1px solid var(--rule)}
+  .tr b{display:block;font-weight:600}.tr span{color:var(--soft);font-size:15px}
+  .logos{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:24px 0 0}
+  .logos li{padding:10px 16px;border:1px solid var(--rule);border-radius:999px;font-weight:500;font-size:15px}
+  .logos li.lead{background:var(--char);color:var(--ivory);border-color:var(--char);font-weight:700;padding:12px 20px}.logos li.lead small{font-weight:500;color:var(--gold);margin-left:6px;font-size:13px}
+  .vision h2{font-size:clamp(34px,4.6vw,58px);max-width:18ch}
+  </style>
+  <div class="band"><div class="wrap split">
+    <div><span class="kick">Training &amp; development</span><h2>Always learning the craft.</h2><p class="lede" style="margin-top:18px">I am currently in advanced training in photojournalism and have taken part in many photography and storytelling workshops and portfolio reviews.</p></div>
+    <ul class="tr" id="tr"></ul>
+  </div></div>
+  <div class="band" style="background:var(--bg2)"><div class="wrap">
+    <span class="kick">Clients &amp; collaborators</span><h2>Trusted by institutions across Africa and beyond.</h2>
+    <ul class="logos" id="logos"></ul>
+  </div></div>
+  <div class="band dark vision"><div class="wrap split">
+    <div><span class="kick">Vision 2030</span><h2>Real stories should inform real decisions.</h2></div>
+    <div>
+      <p>My vision is to become a globally recognised expert in documentary storytelling and a leading voice in social development, working across the development sector, government institutions, non-governmental organisations and social enterprises.</p>
+      <p>By 2030, I aim to be a key stakeholder in community transformation worldwide. I will use ethical storytelling, visual documentation and strategic communication to influence policy, amplify marginalised voices and drive sustainable impact, bridging the gap between communities and decision-makers so that real stories shape development agendas and lasting change.</p>
+      <p>When I am not on assignment, I volunteer with community projects that promote development, mentorship and inclusive growth.</p>
+    </div>
+  </div></div>
+</section>
+
+<!-- SERVICES -->
+<style>
+.svc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);padding:clamp(36px,5vw,64px) 0;border-top:1px solid var(--rule)}
+.svc .tag{font:600 clamp(18px,1.8vw,21px)/1.35 "Plus Jakarta Sans",sans-serif;color:var(--gold);margin:12px 0 0}
+.svc ul{margin:0 0 18px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 22px}
+.svc li{padding-left:18px;position:relative;font-size:15.5px}
+.svc li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:1.5px;background:var(--gold)}
+.ideal{font-size:15px;color:var(--soft)}.ideal b{color:var(--ink)}
+@media(max-width:820px){.svc{grid-template-columns:1fr}.svc ul{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-services">
+  <div class="band dark"><div class="wrap">
+    <span class="kick">Professional services</span>
+    <h1 style="font-size:clamp(38px,5.4vw,70px);max-width:16ch">Expertise that helps you communicate, create and build.</h1>
+    <p class="lede" style="margin-top:22px">I provide professional services across communications, documentary filmmaking, photography and technology. Whether you are an organisation looking to strengthen your communications, a production team developing a documentary, a business seeking professional visual content or an organisation looking to build digital infrastructure, I bring the expertise and execution required to move your project forward.</p>
+  </div></div>
+  <div class="band"><div class="wrap" id="svcs"></div></div>
+  <div class="band dark"><div class="wrap split">
+    <h2>Have a project in mind?</h2>
+    <div><p>Tell me what you are working on, what you want to achieve and where you need professional support.</p><a class="btn g" href="#contact">Let's discuss your project</a></div>
+  </div></div>
+</section>
+
+<!-- WORK -->
+<style>
+.chips{display:flex;gap:8px;padding-bottom:4px}
+.chips button{flex:none;font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+.chips button[aria-selected=true]{background:var(--char);color:var(--ivory);border-color:var(--char)}
+.pj article{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr);gap:clamp(20px,4vw,56px);padding:clamp(32px,4vw,52px) 0;border-top:1px solid var(--rule)}
+.pj article[hidden]{display:none}
+.pm{display:grid;gap:6px;align-content:start;font-size:14.5px;color:var(--soft)}
+.pm b{color:var(--ink);font-weight:600}
+.pj h3{font-size:clamp(22px,2.4vw,30px);margin:6px 0 16px}
+.pj p{font-size:16px}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;margin-top:20px}
+.gal div{aspect-ratio:4/3;border-radius:3px;border:1px dashed var(--rule);background:var(--bg2);display:grid;place-items:center;color:var(--soft);font-size:13px}
+.gal.real{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gal.real button{border:0;padding:0;background:#222;border-radius:3px;overflow:hidden;cursor:zoom-in;aspect-ratio:3/2}
+.gal.real button:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.gal.real img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.gal.real button:hover img{transform:scale(1.04)}
+.lb{position:fixed;inset:0;z-index:20;background:#0d0d0df2;display:none;grid-template-rows:1fr auto;padding:16px}
+.lb.on{display:grid}
+.lb img{max-width:100%;max-height:calc(100vh - 110px);margin:auto;object-fit:contain;display:block}
+.lbbar{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#c9c6bf;font-size:14.5px;padding-top:12px;max-width:1240px;width:100%;margin:0 auto}
+.lbbar div{display:flex;gap:8px;flex:none}
+.lbbar button{min-width:44px;min-height:44px;border-radius:999px;border:1px solid #555;background:none;color:#fff;font:600 18px Inter,sans-serif;cursor:pointer}
+@media(max-width:760px){.gal.real{grid-template-columns:1fr 1fr}.gal.real button:first-child{grid-row:auto;aspect-ratio:3/2}}
+@media(max-width:760px){.pj article{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.gal div:first-child{grid-column:span 2}}
+</style>
+<section class="view" id="v-work">
+  <div class="band dark"><div class="wrap">
+    <span class="kick">Selected work</span>
+    <h1 style="font-size:clamp(38px,5.4vw,70px);max-width:17ch">A collection of stories, perspectives and creative productions.</h1>
+    <p class="lede" style="margin-top:22px">Explore selected assignments, photographic works, documentary productions and visual projects. They cover agriculture, health, education, energy, youth and culture, made with partners across Nigeria and the continent.</p>
+  </div></div>
+  <div class="band" style="padding-bottom:0"><div class="wrap">
+    <div class="chips scroll" id="chips" role="tablist" aria-label="Filter projects"></div>
+  </div></div>
+  <div class="band" style="padding-top:28px"><div class="wrap pj" id="pj"></div>
+    <div class="wrap" style="margin-top:56px"><p class="lede">Each project is an opportunity to understand a story, capture its essence and communicate it through compelling visuals.</p><a class="btn g" href="#contact">Interested in commissioning a project? Get in touch</a></div>
+  </div>
+</section>
+
+<!-- TECHNOLOGY -->
+<style>
+.proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.proj article{padding:26px;border:1px solid var(--rule);border-radius:6px;background:var(--bg);display:flex;flex-direction:column;gap:10px}
+.proj p{color:var(--soft);font-size:15.5px;margin:0}
+.proj a{color:var(--gold);font-weight:600;margin-top:auto;padding-top:8px}
+.areas{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:20px 0 0}
+.areas li{padding:10px 16px;border:1px solid var(--rule);border-radius:999px;font-size:15px}
+@media(max-width:900px){.proj{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-technology">
+  <div class="band dark"><div class="wrap">
+    <span class="kick">Technology &amp; digital innovation</span>
+    <h1 style="font-size:clamp(38px,5.4vw,70px);max-width:17ch">Building systems, developing products and solving practical problems with technology.</h1>
+    <p class="lede" style="margin-top:22px">I work on digital products, software development and technology infrastructure, exploring how well-designed systems and intelligent applications can improve organisational processes and create new opportunities. My work covers software development, DevOps, AI engineering, automation and digital product architecture.</p>
+  </div></div>
+  <div class="band" style="padding-bottom:0"><div class="wrap">
+    <button type="button" data-set="me" data-i="3" style="border:0;padding:0;background:none;width:100%;cursor:zoom-in" aria-label="View: Zion at a three-screen workstation, writing code"><img class="techshot" src="img/me-05.jpg" alt="Zion at a three-screen workstation, writing code"></button>
+  </div></div>
+  <style>
+  .case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
+  .case+.case{margin-top:clamp(48px,7vw,96px);padding-top:clamp(40px,6vw,72px);border-top:1px solid var(--rule)}
+  .case .tag{color:var(--gold);font-weight:600;font-size:15px;margin:10px 0 18px;display:block}
+  .flow{list-style:none;padding:0;margin:18px 0 20px;counter-reset:f}
+  .flow li{counter-increment:f;padding:10px 0 10px 40px;position:relative;border-top:1px solid var(--rule);font-size:15.5px}
+  .flow li::before{content:counter(f);position:absolute;left:0;top:9px;width:26px;height:26px;border-radius:50%;background:var(--char);color:var(--ivory);font:700 13px/26px Inter;text-align:center}
+  .shots{display:grid;gap:10px}
+  .shots button{border:0;padding:0;background:#111;border-radius:6px;overflow:hidden;cursor:zoom-in;display:block;width:100%}
+  .shots img{width:100%;display:block;transition:transform .4s}.shots button:hover img{transform:scale(1.02)}
+  .shots .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .links2{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+  .note2{font-size:13.5px;color:var(--soft);margin-top:10px}
+  @media(max-width:860px){.case{grid-template-columns:1fr}}
+  </style>
+  <div class="band" style="background:var(--bg2)"><div class="wrap">
+    <span class="kick">Selected projects</span><h2>Systems I have designed and built.</h2>
+    <div style="margin-top:40px">
+    <article class="case">
+      <div>
+        <h3 style="font-size:clamp(24px,2.6vw,32px)">OAZI IMAGERY SIA</h3>
+        <span class="tag">Service Intelligence Architecture · in-house digital service management</span>
+        <p>As an IT specialist leading a communications and technology organisation, I have learnt how much a client's experience depends on the systems behind it, from the first point of contact to project closure and the aftercare that sustains long-term relationships and impact.</p>
+        <p>Across diverse projects and partners, I kept seeing the same problem: project tracking, progress updates and internal coordination were fragmented and often inefficient. We started with spreadsheets and other tools. That was a good beginning, but we needed more flexibility, automation and integration across our operations.</p>
+        <p>So I designed and built SIA, our in-house service management infrastructure. It connects every stage of how OAZI IMAGERY delivers work:</p>
+        <ul class="flow">
+          <li>Client enquiries and discovery-call bookings</li>
+          <li>Proposals, contracts and agreements</li>
+          <li>Invoicing and payment gateway integration</li>
+          <li>Project management and progress tracking</li>
+          <li>Internal and client messaging</li>
+          <li>Impact documentation and reporting</li>
+        </ul>
+        <p>One system serves four roles: admin, team, editors and clients. Each client gets a private space to follow their project, approve cuts, download files and message the team.</p>
+        <div class="links2"><a class="btn g" href="https://app.oaziimagery.org">app.oaziimagery.org</a></div>
+        <p class="note2">Screens show sample data.</p>
+      </div>
+      <div class="shots">
+        <button type="button" data-set="sia" data-i="0" aria-label="View SIA overview on desktop, tablet and mobile"><img src="img/sia-01-t.jpg" alt="SIA overview dashboard, client pipeline and client space on laptop, tablet and phone" loading="lazy"></button>
+        <div class="row">
+          <button type="button" data-set="sia" data-i="1" aria-label="View SIA pipeline, client space and crew schedule"><img src="img/sia-02-t.jpg" alt="SIA client pipeline, client space and crew and kit schedule" loading="lazy"></button>
+          <button type="button" data-set="sia" data-i="2" aria-label="View SIA on mobile"><img src="img/sia-03-t.jpg" alt="SIA on mobile: overview, enquiries, messages, editor jobs and client space" loading="lazy"></button>
+        </div>
+      </div>
+    </article>
+    <article class="case">
+      <div>
+        <h3 style="font-size:clamp(24px,2.6vw,32px)">OAZI IMAGERY website</h3>
+        <span class="tag">oaziimagery.org · design and build</span>
+        <p>The public face of OAZI IMAGERY, built around its promise: Your story. Our strategy. Shared impact. It presents the organisation's three pillars, its sectors and its work in the field, using real photography of real people rather than stock images.</p>
+        <p>The site connects directly to SIA. Every enquiry and discovery-call request made on the website lands in the system, and clients sign in through it to their own project space. It is fully responsive across desktop, tablet and mobile.</p>
+        <div class="links2"><a class="btn g" href="https://oaziimagery.org">oaziimagery.org</a><a class="btn" href="https://app.oaziimagery.org">Client sign in</a></div>
+      </div>
+      <div class="shots">
+        <button type="button" data-set="sia" data-i="3" aria-label="View the OAZI IMAGERY website on desktop, tablet and mobile"><img src="img/web-01-t.jpg" alt="OAZI IMAGERY website on laptop, tablet and phone" loading="lazy"></button>
+        <button type="button" data-set="sia" data-i="4" aria-label="View the OAZI IMAGERY website on mobile"><img src="img/web-02-t.jpg" alt="OAZI IMAGERY website pages on mobile" loading="lazy"></button>
+      </div>
+    </article>
+    <article class="case ceem">
+      <div>
+        <h3 style="font-size:clamp(24px,2.6vw,32px)">Ceempod</h3>
+        <span class="tag">Real-world experience ecosystem · founder and product lead</span>
+        <p>People can learn skills more easily than ever. What is hard to find is a place to use them: a real project, real teammates and honest feedback. Knowing is not the same as doing. That gap is why we are building Ceempod.</p>
+        <p>Ceempod is a real-world experience ecosystem where learners, aspiring professionals and founders build capability together. People join <b>Pods</b>, small teams with complementary skills, take on real responsibilities, review each other's work and keep a record of what they contributed.</p>
+        <ul class="flow">
+          <li><b>Discover</b> and <b>Define</b>: find a Pod or bring an idea</li>
+          <li><b>Connect</b>: the Intelligent Pod Engine suggests teammates</li>
+          <li><b>Learn</b> and <b>Build</b>: guided practice and shared project goals</li>
+          <li><b>Demonstrate</b> and <b>Grow</b>: feedback, a record of work, the next step</li>
+        </ul>
+        <p>It runs on two systems: a Capability Building System for guided learning and practice, and a Venture Building System for teams working toward shared goals. Experienced Guild members guide collaboration and review proposals, and beginners are welcome.</p>
+        <p>As founder, with co-founder Phoebe Ogbaji Ogei, I lead the product, from the landing page and design system to the platform build.</p>
+        <div class="links2"><a class="btn g" href="https://ceempod.com">ceempod.com</a></div>
+        <p class="note2">Screens are concept mockups. Pods, names and tasks are examples.</p>
+      </div>
+      <div class="shots">
+        <button type="button" data-set="ceem" data-i="0" aria-label="View the Ceempod landing page on desktop, tablet and mobile"><img src="img/ceem2-01-t.jpg" alt="Ceempod landing page concept on laptop, tablet and phone" loading="lazy"></button>
+        <div class="row">
+          <button type="button" data-set="ceem" data-i="1" aria-label="View the Ceempod Pod workspace"><img src="img/ceem2-02-t.jpg" alt="Ceempod Pod workspace concept on desktop and mobile" loading="lazy"></button>
+          <button type="button" data-set="ceem" data-i="2" aria-label="View Ceempod on mobile"><img src="img/ceem2-03-t.jpg" alt="Five Ceempod mobile screens: start, discover, your Pod, peer review and grow" loading="lazy"></button>
+        </div>
+      </div>
+    </article>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap split">
+    <div><span class="kick">Areas of technical work</span><h2>Where I build.</h2><ul class="areas" id="areas"></ul></div>
+    <div><p class="lede">I am particularly interested in building solutions that address real operational challenges and deliver measurable value.</p><a class="btn g" href="#contact">Have a product or system you want to build? Let's discuss it</a></div>
+  </div></div>
+</section>
+
+<!-- CONTACT -->
+<style>
+.form{display:grid;gap:16px}
+.form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.form input,.form textarea,.form select{font:16px Inter,sans-serif;padding:13px 14px;border-radius:6px;border:1px solid #3a3a38;background:#1f1f1e;color:var(--ivory);min-height:48px}
+.form textarea{min-height:140px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.done{display:none;padding:20px;border:1px solid var(--gold);border-radius:6px}
+.done.on{display:block}
+.cl{list-style:none;padding:0;margin:20px 0 28px}
+.cl li{padding:10px 0;border-top:1px solid #2e2e2c}
+.det{display:grid;gap:4px;font-size:15.5px}.det b{color:var(--gold);font-weight:600}
+@media(max-width:560px){.two{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-contact">
+  <div class="band dark"><div class="wrap split">
+    <div>
+      <span class="kick">Let's work together</span>
+      <h1 style="font-size:clamp(36px,4.8vw,60px)">Have a project, assignment or opportunity in mind?</h1>
+      <p class="lede" style="margin-top:20px">Whether you are looking for a communications professional, documentary filmmaker, professional photographer or technology specialist, I would be glad to hear from you.</p>
+      <p>I welcome enquiries from organisations, businesses, agencies, production teams, institutions and individuals interested in professional collaborations.</p>
+      <h3 style="margin-top:28px">What can we work on together?</h3>
+      <ul class="cl" id="cl"></ul>
+      <div class="det">
+        <span><b>Email</b> <a href="mailto:odehagajizion@gmail.com">odehagajizion@gmail.com</a></span>
+        <span><b>Telephone</b> <a href="tel:+2347085602710" style="white-space:nowrap">+234 708 560 2710</a></span>
+        <span><b>WhatsApp</b> <a href="https://wa.me/message/QXIZCUZLARQHC1" style="white-space:nowrap">+234 706 924 2191</a></span>
+        <span class="soc"><b>Social</b> <a href="https://www.linkedin.com/in/odeh-agaji-zion-78907824a" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/odehagajizion" target="_blank" rel="noopener">Instagram</a> · <a href="https://x.com/odehagajizion" target="_blank" rel="noopener">X</a> · <a href="https://www.facebook.com/share/1ASaeBJAMp/" target="_blank" rel="noopener">Facebook</a></span>
+        <span><b>Location</b> Nigeria · Available for local and international engagements.</span>
+      </div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:18px">Tell me about your project.</h3>
+      <form class="form" id="form">
+        <div class="two">
+          <label>Name<input id="f-name" required autocomplete="name"></label>
+          <label>Email<input id="f-mail" type="email" required autocomplete="email"></label>
+        </div>
+        <label>Organisation<input id="f-org" autocomplete="organization"></label>
+        <label>Area of work<select id="f-area"></select></label>
+        <label>Your project<textarea id="f-msg" required></textarea></label>
+        <input type="checkbox" id="f-bot" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <button class="btn g" type="submit" id="send" style="justify-self:start">Start a conversation</button>
+      </form>
+      <div class="done" id="sent" role="status">
+        <p><b>Thank you.</b> Your message has been sent. I will reply to you by email soon.</p>
+      </div>
+      <div class="done" id="done" role="status">
+        <p><b>Thank you.</b> Your message is ready. Copy it and send it to <b>odehagajizion@gmail.com</b>.</p>
+        <button class="btn" type="button" id="copy">Copy message</button>
+      </div>
+    </div>
+  </div></div>
+</section>
+</main>
+
+<style>
+footer{background:#0d0d0d;color:#8d939a;padding:28px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}footer a{text-decoration:none}footer a:hover{color:var(--ivory)}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <img id="lbimg" alt="">
+  <div class="lbbar"><span id="lbcap"></span><div><button type="button" id="lbp" aria-label="Previous photo">‹</button><button type="button" id="lbn" aria-label="Next photo">›</button><button type="button" id="lbx" aria-label="Close">×</button></div></div>
+</div>
+<footer><div class="wrap">
+  <span style="display:flex;align-items:center;gap:12px"><svg class="mk" style="width:26px;height:26px" aria-hidden="true"><use href="#mk"/></svg>© <span id="yr"></span> Zion Odeh Agaji · Nigeria</span>
+  <nav aria-label="Social">
+    <a href="https://www.linkedin.com/in/odeh-agaji-zion-78907824a" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/odehagajizion" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/odehagajizion" target="_blank" rel="noopener">X</a><a href="https://www.facebook.com/share/1ASaeBJAMp/" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/message/QXIZCUZLARQHC1" target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+</div></footer>
+
+<script>
+{
+  const $=id=>document.getElementById(id);
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const disc=[
+    ["Communications & Strategy","Strategic communication, brand storytelling, digital campaigns and impact communication that help organisations build visibility, strengthen relationships and connect with the people who matter."],
+    ["Documentary Filmmaking","Researching, developing and producing compelling visual narratives that document real experiences, amplify important stories and preserve meaningful perspectives."],
+    ["Professional Photography","Creating distinctive visual content for individuals, organisations, brands and institutions through professional photography, visual documentation and creative production."],
+    ["Technology & Digital Solutions","Developing and implementing digital platforms, software solutions and technology infrastructure, with a focus on DevOps, AI engineering, automation and operational efficiency."]];
+  $("disc").innerHTML=disc.map((d,i)=>`<article><span class="num">0${i+1}</span><h3>${esc(d[0])}</h3><br><p>${esc(d[1])}</p></article>`).join("");
+
+  const cascade=[["cascade-07","Five women farmers working a row of crops beyond freshly tilled soil"],["cascade-01","Two women tending a chilli field in Northern Nigeria"],["cascade-02","A smiling woman farmer in a yellow hijab seated against a mud wall"],["cascade-08","A woman farmer in red and black lace standing against a mud wall"],["cascade-09","Four women farmers in bright hijabs harvesting among green crops"],["cascade-10","A woman farmer holding up her hoe in the sun"],["cascade-11","Three women farmers weeding a sweet potato field"],["cascade-03","A group of women farmers seated together outside a village home"],["cascade-04","Women's hands holding freshly harvested red chillies"],["cascade-05","A woman farmer holding sweet potatoes from her field"],["cascade-06","A smiling woman farmer in a pink hijab holding a hoe"]];
+
+  const vals=[["Purpose","Every project should have a clear objective and meaningful value."],["Creativity","I approach challenges with curiosity, originality and an open mind."],["Professionalism","I value preparation, collaboration, accountability and quality delivery."],["Innovation","I continuously explore better ways to communicate, create and solve problems."]];
+  $("vals").innerHTML=vals.map(v=>`<li><b>${esc(v[0])}</b><span>${esc(v[1])}</span></li>`).join("");
+
+  const tr=[["Green Leaf Stories with StoryMi Academy and the Institut Français du Nigeria","Workshops and portfolio reviews with Adeokun Adesegun, Sophie Bouillon, Taiwo Aina and Dawali David"],["Rhythms of Resilience, 8th Abuja International Photo Festival","With Osaze Efe, Colins Delfosse, Kelechi Amadi, Onye Ubanatu and Bayo Omoboriowo"],["Lens and Lines Podcast","With Oriye and Ed Kashi"],["Introduction to Drone Journalism","Code for Africa's Drone Journalism Program"]];
+  $("tr").innerHTML=tr.map(t=>`<li><b>${esc(t[0])}</b><span>${esc(t[1])}</span></li>`).join("");
+  $("logos").innerHTML=["Getty Images","Bill & Melinda Gates Foundation","USAID","UNICEF","UN-WIPO","ECOWAS","ROGEAP","GAIN","CARE Nigeria","Resolve to Save Lives","AIDS Healthcare Foundation","Medicaid Cancer Foundation","GOPA Worldwide Consultants","Beast Philanthropy","Ciclicas","Miva University"].map((c,i)=>i===0?`<li class="lead">${esc(c)} <small>Commissioned contributor</small></li>`:`<li>${esc(c)}</li>`).join("");
+  const svcs=[
+    {t:"Communications & Strategic Storytelling",g:"Make your work visible. Communicate your value. Build meaningful connections.",d:"I help organisations and businesses develop communication strategies and compelling narratives that strengthen their visibility, communicate their impact and connect with their target audiences.",h:"Services include",l:["Strategic communications and planning","Brand messaging and positioning","Corporate and organisational storytelling","Digital communications and content strategy","Campaign development and execution","Public relations and stakeholder engagement","Social-impact and advocacy communications"],i:"Businesses, NGOs, development organisations, institutions and growing brands."},
+    {t:"Documentary Filmmaking & Video Production",g:"Real stories. Thoughtful production. Meaningful perspectives.",d:"I work on documentary and video productions that capture authentic experiences, communicate important issues and preserve stories through film.",h:"Services include",l:["Documentary research and development","Story development and scripting","Documentary filming and production","Interviews and field documentation","Visual storytelling","Corporate and institutional video production","Social-impact films and campaign videos"],i:"NGOs, development organisations, media houses, institutions, production teams and businesses."},
+    {t:"Professional Photography",g:"Creating images that communicate, connect and leave lasting impressions.",d:"I provide professional photography services for individuals, brands, organisations and institutions that require quality visual content for documentation, communication, marketing and publication.",h:"Services include",l:["Corporate and institutional photography","Portrait and professional headshot photography","Event and conference photography","Editorial and documentary photography","Brand and campaign photography","Community and field documentation","Photography for publications and digital platforms"],i:"Corporate clients, organisations, media platforms, event organisers, brands and individuals."},
+    {t:"Technology, DevOps & AI Engineering",g:"Building digital solutions that improve how businesses and organisations operate.",d:"I work on the development and implementation of digital platforms, software solutions and technology infrastructure designed to streamline operations, improve efficiency and support sustainable growth.",h:"Areas of work include",l:["Web application and software development","DevOps and deployment infrastructure","Cloud environments and system configuration","AI engineering and intelligent applications","Workflow automation and system integrations","Business operations and management systems","Digital product architecture and implementation"],i:"Startups, businesses, organisations, founders and teams looking to develop or improve their digital infrastructure."}];
+  $("svcs").innerHTML=svcs.map((s,n)=>`<div class="svc"><div><span class="num">0${n+1}</span><h2 style="font-size:clamp(28px,3.2vw,40px)">${esc(s.t)}</h2><p class="tag">${esc(s.g)}</p></div><div><p>${esc(s.d)}</p><p><b>${esc(s.h)}:</b></p><ul>${s.l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p class="ideal"><b>Ideal for:</b> ${esc(s.i)}</p></div></div>`).join("");
+
+  const pj=[
+    {set:"cascade",t:"CASCADE Project: Building Climate-Resilient Agriculture in Northern Nigeria",by:"Global Alliance for Improved Nutrition (GAIN) with CARE Nigeria",where:"Bauchi, Jigawa, Kebbi and Nasarawa States",th:"Agriculture & climate",p:["An impact-driven story showing how local farmers in Bauchi, Jigawa, Kebbi and Nasarawa States are improving resilient agricultural production through the CASCADE Project, implemented by GAIN.","The project gave farmers access to improved, climate-resilient seed varieties designed to withstand harsh weather and degraded soil across diverse agro-ecological zones. By strengthening farmers' capacity to adapt to climate stress, it contributes to higher crop productivity, better food security and more sustainable farming in vulnerable communities.","Through visual storytelling and field documentation, this work shows how targeted agricultural support can empower smallholder farmers, improve livelihoods and build long-term resilience against climate change in Northern Nigeria."]},
+    {set:"enbago",t:"Youth Talent Development in Apa-Agatu",by:"Enbago Youth & Sports Foundation, with support from Apochi Owoicho",where:"Apa-Agatu, Benue State",th:"Youth & sport",p:["The Enbago Youth & Sports Foundation is one of the most impactful youth-focused initiatives in the Apa-Agatu community, dedicated to discovering, nurturing and empowering young people through sport.","Its annual football tournament brings together youths from different communities to showcase their talents and build teamwork, discipline and leadership. Beyond competition, the tournament supports social cohesion, peacebuilding and positive youth engagement in a region affected by conflict and limited opportunities.","This project documents how sport can drive youth development, talent discovery and community resilience, offering young people hope, visibility and pathways to pursue their dreams."]},
+    {set:"mivax",t:"Envisioning the Future: Secondary School Excursion to Miva University",by:"Miva University",where:"Abuja",th:"Education",p:["Secondary school students visited Miva University on an excursion to explore what is possible as they imagine where they will study next.","They toured the library and e-library, got hands-on in the robotics lab with robotic arms and virtual reality headsets, and met the student success advisory team who guide learners through university life.","This project documents curiosity at its brightest: young people seeing, touching and testing the future they could build."]},
+    {set:"miva",t:"Student Games: Extracurricular Sports at Miva University",by:"Miva University",where:"Abuja",th:"Youth & sport",p:["An extracurricular programme by Miva University that brings students together to engage and take part in games outside the classroom.","For a university whose learning happens largely online, these days on the pitch give students the chance to meet in person, compete as teams and build friendships beyond the screen.","This project documents the energy, teamwork and joy of student life, from the warm-ups and the matches to the moment the trophy is lifted."]},
+    {set:"niger",t:"Mission ONE Medical Outreach, Niger Republic",by:"Mission ONE",where:"Niger Republic",th:"Health & humanitarian",p:["Mission ONE is a Christian ministry that partners with local church leaders to serve communities with the gospel and with practical care. In Niger Republic, that care took the form of a medical outreach bringing consultations, health checks and free medicines to families who rarely have access to them.","Health workers registered families, checked blood pressure, examined children and dispensed treatment, often through the windows of a makeshift clinic and the outreach van.","This project documents care reaching people where they are, and the patience, relief and dignity of those who came to receive it."]},
+    {set:"medical",t:"Medical Outreach to Apa-Agatu Community",by:"Community-led intervention mobilised by Apochi Owoicho",where:"Apa-Agatu, Benue State",th:"Health & humanitarian",p:["For several years, communities in Apa-Agatu have faced repeated attacks by suspected bandits, resulting in loss of life, injuries, displacement and the destruction of farmland. Many families have been forced from their homes and livelihoods, leaving them with limited access to food, healthcare and basic social services.","In response, Apochi Owoicho, a distinguished son of the soil, mobilised funds, volunteers and medical professionals to carry out a comprehensive medical outreach providing urgent healthcare to affected residents.","This project documents a story of community-driven intervention, showing how collective action, local leadership and timely medical support can restore hope, dignity and resilience among vulnerable people."]},
+    {set:"apochi",t:"Apochi Owoicho: From Grassroots to Declaration",by:"Personal photographer to Apochi Owoicho",where:"Apa-Agatu, Benue State",th:"Leadership & community",p:["As Apochi Owoicho's personal photographer, I documented his grassroots work across Apa-Agatu over time, from quiet moments and community engagements to the day he declared his intention to run for the Apa-Agatu seat in the House of Representatives.","From community games like catapult contests and sack races to beautification days painting trees and recycled tyres, the collection follows the people around him as much as the man himself: supporters, ward groups and families who turned out, marched and made their voices heard.","It is a long-form record of how leadership is built and seen at the community level."]},
+    {set:"school",t:"Clean Water for Schoolgirls",by:"School water and hygiene",where:"Government Girls Secondary School, Bauchi State",th:"Water & sanitation",p:["A visual story of schoolgirls and the new water point at their school: clean water flowing from new taps, girls drinking and washing their hands, and the everyday life of the school around it.","Reliable water at school is about more than thirst. It supports hygiene, health and dignity, and helps girls stay in class."]},
+    {set:"shewings",t:"Keep the Girls in School Campaign",by:"SheWings Project by CICLICAS",where:"Aveco Secondary School, Makurdi, Benue State",th:"Education & gender",p:["The Keep the Girls in School Campaign, under the SheWings Project by CICLICAS, is an advocacy and service-driven initiative promoting sustained access to education for adolescent girls through menstrual health support and community engagement.","It tackles one of the key barriers to girls' education, period poverty, by providing menstrual healthcare supplies, awareness sessions and psychosocial support so girls can attend school with dignity and confidence. The campaign works with schools, parents and community leaders to create safe, inclusive learning environments.","This project highlights where health, education and gender equity meet, showing how targeted menstrual health interventions can reduce absenteeism, improve retention and help girls stay in school and reach their full potential."]},
+    {set:"rogeap",t:"ROGEAP Off-Grid Electricity Supply Chain Management Workshop",by:"ECOWAS in partnership with the World Bank",where:"Regional Off-Grid Electrification Access Project",th:"Energy",p:["The ROGEAP Supply Chain Management Workshop is a capacity-building programme for small and medium-sized enterprises working in the energy sector.","The training equips participants with technical and business skills to strengthen off-grid electricity solutions, improve supply chain efficiency and expand access to reliable, affordable power in underserved and rural communities across Africa, supporting sustainable energy delivery, job creation and inclusive growth.","This project highlights the role of private-sector innovation and regional collaboration in closing Africa's electricity access gap through clean, decentralised energy systems."]},
+    {set:"otukpo",t:"Otukpo Got Talent Season 10: Celebrating Cultural Heritage",by:"Otukpo Got Talent",where:"Otukpo, Benue State",th:"Arts & culture",p:["Otukpo Got Talent Season 10 is a creative and cultural showcase that brings young people together to celebrate talent, identity and heritage through the performing arts.","Young performers take the stage through music, dance, spoken word and other cultural and artistic forms. Beyond entertainment, the event promotes cultural preservation, confidence and youth empowerment by giving emerging talent visibility and a supportive audience.","This project documents the power of art and culture to amplify young voices, strengthen community bonds and inspire the next generation to embrace their creativity and roots."]},
+    {set:"eat",t:"Eat Healthy Workshop",by:"Community nutrition programme",where:"Awareness and capacity building",th:"Health & nutrition",p:["The Eat Healthy Workshop is a community-focused awareness and capacity-building programme promoting healthy eating habits and nutritious, balanced diets.","Through interactive sessions and practical guidance, it teaches food choices that support wellbeing, disease prevention and quality of life, and encourages families to adopt sustainable nutrition practices using locally available foods.","This project highlights the role of nutrition education in building healthier communities and helping people make informed decisions about their daily diet."]},
+    {set:"ilpw",t:"International Lead Poisoning Prevention Week",by:"Resolve to Save Lives, UNICEF and the Federal Ministry of Health, Nigeria",where:"Abuja",th:"Health & nutrition",p:["International Lead Poisoning Prevention Week is a public health campaign educating communities about the dangers of lead exposure, its harmful effects on children and practical ways to prevent it.","The campaign raises awareness of common sources of lead in the environment, the health risks especially for young children, and the importance of early detection. Through community outreach, media engagement and stakeholder collaboration, it promotes safer practices, policy action and public understanding.","This project highlights the critical role of advocacy and education in protecting children's health and creating safer, lead-free environments."]}];
+  const medical=[["medical-24","Hands holding a paracetamol injection ampoule"],["medical-17","A patient resting on a hospital bed beside an IV drip"],["medical-25","A nurse setting a patient's IV line"],["medical-18","An elderly man in a woven cap during a blood-pressure check"],["medical-20","A nurse fitting a blood-pressure cuff on an elderly woman"],["medical-14","A health worker checking a woman's blood pressure as a nurse works behind"],["medical-19","A health worker recording a consultation in the clinic register"],["medical-26","A health worker preparing a medicine sachet for a patient"],["medical-22","A nurse unpacking donated medicines at the Apa LGA clinic"],["medical-16","A nurse preparing an injection, seen through a window screen"],["medical-12","Hands hanging a saline bag on a drip stand"],["medical-13","An IV line running to a resting patient"],["medical-15","A hand holding a blister of tablets"],["medical-23","A box of donated medical supplies"],["medical-21","A nurse taking a blood-pressure reading beside stacked medicines"],["medical-04","A volunteer taking an elderly man's blood pressure at the outreach"],["medical-05","A health worker in consultation with an elderly patient"],["medical-06","Volunteers registering residents at the outreach"],["medical-07","A smiling volunteer holding up a rapid diagnostic test"],["medical-08","Gloved hands dispensing tablets from a medicine tin"],["medical-09","Volunteers reading a prescription at the pharmacy table"],["medical-10","Two volunteers sharing a laugh outside the clinic classrooms"],["medical-11","Apochi Owoicho speaking with residents at the outreach"]];
+  const apochi=[["apochi-01","Apochi Owoicho reading his phone by a window, in black and white"],["apochi-02","Apochi Owoicho and a colleague checking their phones beside a car"],
+    ["apochi-04","Apochi Owoicho addressing young people on a bus during a field visit"],["apochi-05","Apochi Owoicho in conversation with young visitors holding notebooks"],["apochi-06","Apochi Owoicho trying his hand at a weaving loom"],["apochi-07","Apochi Owoicho and a weaver at a women's craft workshop"],["apochi-08","A young woman taking notes at the weaving workshop"],["apochi-09","Visitors walking beneath the panels of a solar mini-grid"],["apochi-14","Apochi Owoicho walking with the visiting group"],["apochi-10","Apochi Owoicho with the visiting group at the Husk Power Systems mini-grid"],["apochi-11","A selfie with Apochi Owoicho under a tree"],["apochi-12","Apochi Owoicho on a call beside the bus"],["apochi-13","Apochi Owoicho speaking with the group beside the bus"],
+    ["apochi-15","Apochi Owoicho addressing young people in a classroom"],["apochi-19","Apochi Owoicho speaking to a full classroom"],["apochi-16","Apochi Owoicho with a large group of young people in a lecture hall"],["apochi-21","Apochi Owoicho holding a card that reads 'We believe in the future of Apa and Agatu'"],["apochi-18","Young people with Agatu & Apa placards at a community session"],["apochi-17","The Odugbeho chapter of the Alliance for the Advancement of Apa-Agatu (AAA Network)"],["apochi-22","Apochi Owoicho speaking in a meeting"],["unic-01","Apochi Owoicho on the stairs at the UN Information Centre, in black and white"],["apochi-20","Apochi Owoicho walking with his office file"],
+    ["aa-01","Apochi Owoicho joining villagers for a catapult game under the trees"],["aa-02","A villager takes aim with a catapult as the community watches"],["aa-03","Men leaping in a sack race as the community cheers"],["aa-04","Women laughing as they climb into sacks for the race"],["aa-05","An elderly woman laughing mid-hop in a sack race"],["aa-06","Women racing in sacks under the mango trees"],["aa-07","A young man laughing at the community games"],["aa-08","Apochi Owoicho painting a tree during a community beautification exercise"],["aa-09","A woman painting recycled tyres for the community space"],["aa-10","A young woman painting a tyre yellow as men dig the ground"],
+    ["rally-01","Women supporters holding a banner for Apochi Owoicho"],["rally-07","A supporter dancing in front of ward banners"],["rally-08","Supporters cheering behind the Ogbaulu Ward banner"],["rally-05","Supporters walking down a street, in black and white"],["rally-02","A woman in a black cap holding a banner, surrounded by other community members"],["rally-03","A smiling woman in a black cap holding a white banner"],["rally-06","Marchers holding banners, in black and white"],["rally-09","Nigerian and party flags above the crowd"],["rally-04","A man in a leopard-print jacket and others in caps gathered in Apa-Agatu"],["rally-10","A party flag flying above a supporter"]];
+  const enbago=[["enbago-15","A youth football team lined up with arms folded, in black and white"],["enbago-16","Players in a team huddle seen from below, in black and white"],["enbago-01","A young woman in green strikes a penalty as a packed crowd watches"],["enbago-02","Apochi Owoicho shaking hands in front of the Enbago Youth & Sports Foundation backdrop"],["enbago-03","The 2025 men's and women's champion trophies on the officials' table"],["enbago-04","A goalkeeper waits as a penalty is taken, seen through the net"],["enbago-05","Shooting Star FC players lined up, hands on hips, before kick-off"],["enbago-06","An Enbago referee holding the match ball"],["enbago-07","Guests at the officials' table beside the trophies, including Apochi Owoicho"],["enbago-08","A smiling spectator in blue among the crowd"],["enbago-09","Organisers in Enbago shirts on the pitch at sunset"],["enbago-10","Players in a pre-match huddle, in black and white"],["enbago-11","A player salutes after a penalty, framed between the goalkeeper's gloves, in black and white"],["enbago-12","Two Enbago match officials with whistle and ball, in black and white"],["enbago-13","A player in number 10 celebrates with arms raised, in black and white"],["enbago-14","A young woman in a green number 10 shirt, looking down"],["apochi-03","Apochi Owoicho presenting football jerseys for young players at a community court"]];
+  const me=[["me-02","Zion crouching with a camera between shelters at a displacement camp, in black and white"],["me-03","Zion with his crew and cameras on set under a child-friendly space tent"],["me-04","Zion filming an interview at a displacement camp"],["me-05","Zion at a three-screen workstation, writing code"],["me-06","Zion in a hotel room with his media lanyard, in black and white"],["me-07","Zion's Getty Images media badge for Goalkeepers 2030, laid out with his kit"],["me-08","Zion on a flight, in black and white"],["me-09","An Air Peace jet seen past the wing from Zion's window seat"],["me-10","Zion in silhouette at a window"]];
+  const miva=[["miva-01","A student lifts her fist and trophy as teammates cheer"],["miva-02","A student leaps in the air holding a trophy, in black and white"],["miva-03","A smiling student raises a trophy overhead, in black and white"],["miva-04","A Tari FC number 4 holding a ball and trophy, seen from behind, in black and white"],["miva-05","A student holds out a trophy with a ball under his arm, in black and white"],["miva-06","Hands holding a silver trophy, in black and white"],["miva-07","A student strikes the ball on the turf as another chases"],["miva-08","Students running for the ball on the five-a-side pitch"],["miva-09","A player's boots and the ball on the turf"],["miva-10","A student in a red bandana with arms spread wide"],["miva-11","Teammates sharing a playful hug on the pitch"],["miva-12","Players greeting each other, a Tari FC number 5 among them"],["miva-13","A student warming up in headphones"],["miva-14","A student seen through the pitch-side fence"],["miva-15","A player checks her phone on the sideline"],["miva-16","A supporter cheering from the touchline"],["miva-17","A spectator in conversation beside the pitch"]];
+  const L=(k,a)=>a.map((c,i)=>[`${k}-${String(i+1).padStart(2,"0")}`,c]);
+  const shewings=L("shewings",["Schoolgirls in red berets holding up sanitary pads and campaign signs","Students hold up SDG 4, SDG 5 and 'End the stigma' signs","Hands holding sanitary pads in a circle","Schoolgirls cheering and throwing pads in the air"]);
+  const otukpo=L("otukpo",["Two dancers in yellow leaping across the stage","A singer reaching up under blue stage lights","The crowd watching the Season 10 stage at night","A young singer performing with joy","Cultural dancers in motion","A dancer leaping high above the troupe","A singer on the Otukpo's Got Talent Season 10 stage"]);
+  const rogeap=L("rogeap",["Guests greeting each other outside the workshop venue","Participants walking out of the venue together","Participants in discussion at the workshop door","Participants reviewing workshop materials","A facilitator presenting a slide on energy access","A facilitator drawing a user persona on a flip chart","A participant photographing a slide on cash flow","A participant speaking during a session"]);
+  const ilpw=L("ilpw",["Campaigners marching beside a sound truck with 'Act now' signs","Partner logos on a campaigner's shirt","Marchers with signs, Aso Rock behind","Campaigners walking the road in Prevention Week 2025 shirts","A campaigner holding an 'Act now!' sign","Marchers outside a federal government building","Campaigners in red shirts cheering"]);
+  const eat=L("eat",["A chef in training grinding ingredients in a teaching kitchen","Trainees preparing meat in a bowl","Trainees trimming meat on a cutting board"]);
+  const front=(a,k)=>{const i=a.findIndex(x=>x[0]===k);if(i>0)a.unshift(a.splice(i,1)[0]);};
+  front(shewings,"shewings-03");front(otukpo,"otukpo-05");front(ilpw,"ilpw-07");
+  const school=[["school-02","A schoolgirl drinking from a new water tap"],["school-04","A schoolgirl washing her hands at the taps"],["school-01","Schoolgirls in blue hijabs seated together, one looking back at the camera"],["school-03","Schoolgirls in blue hijabs posing together and smiling"]];
+  const niger=[["niger-01","A mother holding her baby during a consultation with health workers"],["niger-02","A gloved hand reaching through the dispensary window to patients"],["niger-03","A health worker recording a blood-pressure reading"],["niger-04","A health worker registering a young girl as her mother smiles"],["niger-05","A smiling woman waiting outside the outreach site"],["niger-06","A man smiling at the window of the outreach van"],["niger-07","An elderly man at the vehicle window, in black and white"],["niger-08","Gloved hands opening a medicine sachet"],["niger-09","A gloved hand holding tablets"],["niger-10","A sleeping baby in its mother's arms"],["niger-11","A close-up of a child's legs and feet"]];
+  const sia=[["sia-01","OAZI IMAGERY SIA on desktop, tablet and mobile (sample data)"],["sia-02","SIA client pipeline, client space and crew and kit schedule (sample data)"],["sia-03","SIA on mobile: one system, four roles (sample data)"],["web-01","The OAZI IMAGERY website on desktop, tablet and mobile"],["web-02","The OAZI IMAGERY website on mobile"]];
+  const ceem=[["ceem2-01","Ceempod landing page concept on desktop, tablet and mobile, using the live site wording"],["ceem2-02","Ceempod Pod workspace concept on desktop and mobile"],["ceem2-03","Ceempod mobile concept: start, discover, your Pod, peer review and grow"]];
+  const hl=[["hl-11","Women farmers at work beyond dry, tilled soil · CASCADE, Jigawa State","big"],["hl-14","Hands holding freshly harvested red chillies · CASCADE",""],["hl-06","Portrait of a billionaire CEO in silhouette at a high-rise window, Abuja","tall"],["hl-01","An elderly man during a blood-pressure check · Apa-Agatu medical outreach",""],["hl-32","A boy raises his fist against the blue sky · Kano","wide"],["hl-09","A mother and her baby at a consultation · Mission ONE, Niger Republic",""],["school-02","A schoolgirl drinking from a new water tap · Government Girls Secondary School, Bauchi State",""],["hl-23","Schoolgirls cheering · Keep the Girls in School, Aveco Secondary School, Makurdi, Benue State","wide"],["hl-15","The team, arms folded · Enbago Youth & Sports Foundation",""],["hl-29","Dancers in motion · Otukpo Got Talent Season 10",""],["hl-17","Tari FC number 4 with ball and trophy · Miva University student games",""],["hl-30","Campaigners laughing in red · Lead Poisoning Prevention Week 2025, Abuja","wide"],["lagos-02","Portrait outside the World Trade Center, Abuja","tall"],["hl-04","Leaders walking down a stairway, seen from above","wide"],["hl-10","OAZI IMAGERY SIA: one system, four roles · software design (sample data)","wide"],["hl-07","The Vice-Chancellor addressing the Miva Open University 2026 Matriculation Ceremony","wide"],["hl-38","Three girls sharing a book · Ichwa IDP camp, Makurdi, Benue State",""]];
+  $("hlw").innerHTML=hl.map((x,i)=>`<button type="button" class="${x[2]}" data-set="hl" data-i="${i}" aria-label="View: ${esc(x[1])}"><img src="img/${x[0]}${x[2]==="big"?"":"-t"}.jpg" alt="${esc(x[1])}" loading="lazy"><span>${esc(x[1])}</span></button>`).join("");
+  const films=[["5C-PXtmkhRY","Film 01"],["Dyaoynih2Xg","Film 02"]];
+  const bts=[["mpkFOOJalKg","Behind the scenes 01"],["QqUlEJp0rHg","Behind the scenes 02"],["lMB7YtOzpac","Behind the scenes 03"]];
+  $("vids").innerHTML=films.map(f=>`<a class="vid" href="https://youtu.be/${f[0]}" target="_blank" rel="noopener" aria-label="Play ${esc(f[1])} on YouTube"><span class="tag2">FILM</span><span class="pl"></span><span class="lb2">${esc(f[1])}<small>Watch on YouTube ↗</small></span></a>`).join("");
+  $("shorts").innerHTML=bts.map(f=>`<a class="vid" href="https://youtube.com/shorts/${f[0]}" target="_blank" rel="noopener" aria-label="Play ${esc(f[1])} on YouTube"><span class="tag2">BTS</span><span class="pl"></span><span class="lb2">${esc(f[1])}<small>Shorts ↗</small></span></a>`).join("");
+  const mivax=[["mx-01","A student tries a VR headset as classmates gather round"],["mx-02","A student controls a robotic arm with a gamepad in the robotics lab"],["mx-03","Students watch a robotics demonstration with an instructor"],["mx-04","Students exploring robots with the robotics lab team"],["mx-05","Students lean in as an instructor demonstrates a robotic arm"],["mx-06","A student watches a collaborative robot arm at work"],["mx-07","A student in a VR headset holds a controller"],["mx-08","Students laughing as a classmate tries virtual reality"],["mx-09","Students crowd around an e-library computer with a guide"],["mx-10","Students browsing the e-library, seen from behind"],["mx-11","Students facing the e-library shelves and screen"],["mx-12","A visitor reflected beside the library shelves"],["mx-13","A student meets the student success advisory team"]];
+  const sets={mivax,hl,ceem,sia,niger,school,cascade,medical,apochi,enbago,me,miva,shewings,otukpo,rogeap,ilpw,eat};
+  $("megal").innerHTML=me.map((x,i)=>`<button type="button" data-set="me" data-i="${i}" aria-label="View: ${esc(x[1])}"><img src="img/${x[0]}-t.jpg" alt="${esc(x[1])}" loading="lazy"></button>`).join("");
+  const gal=s=>{const a=sets[s];if(!a)return`<div class="gal"><div>Photo</div><div>Photo</div><div>Photo</div></div>`;
+    return`<div class="gal real">${a.map((x,i)=>`<button type="button" data-set="${s}" data-i="${i}" aria-label="View: ${esc(x[1])}"><img src="img/${x[0]}-t.jpg" alt="${esc(x[1])}" loading="lazy"></button>`).join("")}</div>`};
+  const themes=["All",...new Set(pj.map(p=>p.th))];
+  $("chips").innerHTML=themes.map((t,i)=>`<button type="button" role="tab" aria-selected="${i===0}">${esc(t)}</button>`).join("");
+  $("pj").innerHTML=pj.map((p,i)=>`<article data-th="${esc(p.th)}"><div class="pm"><span class="num">${String(i+1).padStart(2,"0")}</span><b>${esc(p.by)}</b><span>${esc(p.where)}</span><span>${esc(p.th)}</span></div><div><h3>${esc(p.t)}</h3>${p.p.map(x=>`<p>${esc(x)}</p>`).join("")}${gal(p.set)}</div></article>`).join("");
+  $("chips").addEventListener("click",e=>{
+    const b=e.target.closest("button");if(!b)return;
+    $("chips").querySelectorAll("button").forEach(x=>x.setAttribute("aria-selected",x===b));
+    const t=b.textContent;$("pj").querySelectorAll("article").forEach(a=>a.hidden=!(t==="All"||a.dataset.th===t));
+  });
+
+
+  $("areas").innerHTML=["Software and web application development","DevOps and deployment workflows","Cloud infrastructure and configuration","AI engineering and intelligent systems","API integrations and workflow automation","Digital systems architecture"].map(a=>`<li>${esc(a)}</li>`).join("");
+
+  const work=["Communications and strategic storytelling","Documentary filmmaking and video production","Professional photography and visual assignments","Software development, DevOps and AI engineering","Partnerships, consulting and professional engagements"];
+  $("cl").innerHTML=work.map(w=>`<li>${esc(w)}</li>`).join("");
+  $("f-area").innerHTML=work.map(w=>`<option>${esc(w)}</option>`).join("");
+
+  let msg="";
+  // Web3Forms access key (public by design, it only lets this form email odehagajizion@gmail.com).
+  // Get one free at https://web3forms.com. While empty, the form falls back to copy-to-clipboard.
+  const FORM_KEY="";
+  $("form").addEventListener("submit",async e=>{
+    e.preventDefault();
+    if($("f-bot").checked)return;
+    msg=`Name: ${$("f-name").value}\nEmail: ${$("f-mail").value}\nOrganisation: ${$("f-org").value}\nArea: ${$("f-area").value}\n\n${$("f-msg").value}`;
+    let ok=false;
+    if(FORM_KEY){
+      $("send").disabled=true;$("send").textContent="Sending…";
+      try{
+        const r=await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},
+          body:JSON.stringify({access_key:FORM_KEY,subject:`Website enquiry: ${$("f-area").value}`,from_name:"odehagajizion.com",
+            name:$("f-name").value,email:$("f-mail").value,organisation:$("f-org").value,area:$("f-area").value,message:$("f-msg").value})});
+        ok=(await r.json()).success===true;
+      }catch(err){ok=false}
+    }
+    $("form").style.display="none";$(ok?"sent":"done").classList.add("on");
+  });
+  $("copy").addEventListener("click",async()=>{
+    try{await navigator.clipboard.writeText(msg);$("copy").textContent="Copied"}catch(err){$("copy").textContent="Copy not available, please select and copy"}
+  });
+  $("yr").textContent=new Date().getFullYear();
+
+  let lbSet=null,lbI=0;
+  const lbShow=()=>{const x=sets[lbSet][lbI];$("lbimg").src=`img/${x[0]}.jpg`;$("lbimg").alt=x[1];$("lbcap").textContent=`${x[1]} · ${lbI+1} of ${sets[lbSet].length}`};
+  const lbStep=d=>{const n=sets[lbSet].length;lbI=(lbI+d+n)%n;lbShow()};
+  document.addEventListener("click",e=>{
+    const b=e.target.closest("[data-set]");if(!b||!sets[b.dataset.set])return;
+    lbSet=b.dataset.set;lbI=+b.dataset.i;lbShow();$("lb").classList.add("on");$("lbx").focus();
+  });
+  const lbClose=()=>$("lb").classList.remove("on");
+  $("lbx").addEventListener("click",lbClose);
+  $("lbp").addEventListener("click",()=>lbStep(-1));
+  $("lbn").addEventListener("click",()=>lbStep(1));
+  $("lb").addEventListener("click",e=>{if(e.target===$("lb"))lbClose()});
+  addEventListener("keydown",e=>{if(!$("lb").classList.contains("on"))return;if(e.key==="Escape")lbClose();if(e.key==="ArrowLeft")lbStep(-1);if(e.key==="ArrowRight")lbStep(1)});
+
+  const views=["home","about","services","work","technology","contact"];
+  const show=()=>{
+    const h=location.hash.slice(1);const v=views.includes(h)?h:"home";
+    views.forEach(n=>$("v-"+n).classList.toggle("on",n===v));
+    document.querySelectorAll("#menu a").forEach(a=>a.getAttribute("href")==="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+    window.scrollTo(0,0);
+  };
+  addEventListener("hashchange",show);show();
+}
+</script>
+</body>
+</html>
